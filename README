@@ -1,0 +1,21 @@
+Readme file for Tour d'Algoriythms project.
+By: Walter Okova
+
+
+
+This project was done using Fedora OS with hyperthreading enabled and later on disabled.
+My CPU had 4 physical cores.
+
+
+Ensure all .cpp and .sh files have the execute permission set. Run  
+	"sudo chmod +x *.cpp " and  " sudo chmod +x script.sh"
+
+Ensure the following dependencies are installed,
+	g++ 
+	python3
+
+Type
+    "make"  -  builds all executables.
+    "make time"  - generate time data for each executable. Saved as timeData.csv
+    "make plots" -  generate plots. (Before running this generate the time first).
+    "make clean" - to delete executables and generated csv and png files.
